@@ -1,0 +1,8 @@
+*.class
+bin/
+.idea/
+.vscode/
+tempCodeRunnerFile.java
+jcalendar-1.4/doc/
+jcalendar-1.4/src/
+jcalendar-1.4/bin/
